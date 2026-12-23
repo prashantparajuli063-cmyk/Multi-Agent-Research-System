@@ -1,0 +1,29 @@
+
+# Core LangChain framework
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=0.1.0
+
+
+# Multi-agent orchestration
+langgraph>=1.0,<2.0
+
+# Google Gemini integration
+langchain-google-genai>=4.0,<5.0
+
+# Tavily integrations
+langchain-tavily>=0.1,<1.0
+tavily-python
+
+# Web scraping
+beautifulsoup4>=4.12,<5.0
+requests>=2.31,<3.0
+
+# Environment variables and configuration
+python-dotenv>=1.0,<2.0
+
+# Data validation and structured schemas
+pydantic>=2.0,<3.0
