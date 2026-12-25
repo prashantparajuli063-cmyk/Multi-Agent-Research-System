@@ -1,6 +1,6 @@
 # 🔎 Multi-Agent Research System
 
-An AI-powered research assistant that automates web research using multiple specialized AI agents.
+A smart AI-powered research assistant that turns any research topic into a detailed report. Simply enter a topic, and the system automatically searches the web for relevant information, reads and extracts useful content from different websites, and combines the findings into a structured research report. Finally, an AI critic reviews the generated report to improve its quality.
 
 The project uses LangChain and Google Gemini to search the web, extract useful information, generate research reports, and review the final output.
 
