@@ -1,7 +1,6 @@
 from agents import build_reader_agent, build_search_agent, writer_chain, critic_chain
 
 
-# This function converts Gemini's response into normal text
 def get_text(message):
     content = message.content
 
