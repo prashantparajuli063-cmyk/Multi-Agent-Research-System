@@ -7,21 +7,21 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-#model setup 
+
 
 llm = ChatGoogleGenerativeAI(
     model="gemini-3.5-flash-lite"
 )
 
 
-#1st agent 
+
 def build_search_agent():
     return create_agent(
         model = llm,
         tools= [web_search]
     )
 
-#2nd agent 
+
 
 def build_reader_agent():
     return create_agent(
@@ -30,7 +30,6 @@ def build_reader_agent():
     )
 
 
-#writer chain 
 
 writer_prompt = ChatPromptTemplate.from_messages([
     ("system", "You are an expert research writer. Write clear, structured and insightful reports."),
